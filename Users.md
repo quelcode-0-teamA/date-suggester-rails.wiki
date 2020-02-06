@@ -4,7 +4,7 @@ POST http://localhost:3000/sign_up
 Content-Type: application/json
 ```
 
-```
+```json
 {
   "sign_up_user_params": {
     "name": "nickname",
@@ -18,17 +18,30 @@ Content-Type: application/json
 ```
 
 Data endpoint response payload
-```
-
+```json
+{
+  "id": 1,
+  "name": "user",
+  "email": "email@example.com",
+  "token": "aB6LzQKjEzSzgS82zzcjrnPG",
+  "created_at": "2020-02-06T04:01:54.000Z",
+  "updated_at": "2020-02-06T04:01:54.000Z"
+}
 ```
 
 
 * email
+
+**validates**
+
 UNIQUE
 
 * gender
+
 0: unknown
+
 1: male
+
 2: female
 
 ### [チュートリアルチェック]
@@ -37,7 +50,7 @@ GET http://localhost:3000/tutorial
 Authorization: Bearer TOKEN_XXXX
 ```
 Data endpoint response payload
-```
+```json
 {
   "tutorial_done": true
 }
@@ -53,7 +66,7 @@ POST http://localhost:3000/login
 Content-Type: application/json
 ```
 
-```
+```json
 {
   "sign_in_user_params": {
     "email": "email@example.com",
@@ -81,7 +94,7 @@ Content-Type: application/json
 Authorization: Bearer TOKEN_XXXX
 ```
 
-```
+```json
 {
   "user_params": {
     "name": "nickname",
