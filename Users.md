@@ -40,22 +40,29 @@ Content-Type: application/json
 }
 ```
 ### Options
-gender
+* gender
 
-0: unknown
+    0: unknown
 
-1: male
+    1: male
 
-2: female
+    2: female
 
 ### Validates
-name: presence: true, length: { maximum: 20 }
+* name
+    presence: true
+    length: { maximum: 20 }
 
-email: presence: true, uniqueness: { case_sensitive: false }, length: { maximum: 255 }
+* email
+    presence: true
+    uniqueness: { case_sensitive: false }
+    length: { maximum: 255 }
 
-password: presence: true
+* password
+    presence: true
 
-password_confirmation: presence: true
+* password_confirmation
+    presence: true
 
 ## [ユーザーログイン]
 ### Facts
