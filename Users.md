@@ -13,7 +13,7 @@
 
 ### Facts
 ```
-POST http://localhost:3000/sign_up
+POST http://localhost:3000/v1/sign_up
 Content-Type: application/json
 ```
 ### Arguments
@@ -74,7 +74,7 @@ Content-Type: application/json
 ## [ユーザーログイン]
 ### Facts
 ```
-POST http://localhost:3000/login
+POST http://localhost:3000/v1/login
 Content-Type: application/json
 ```
 ### Response
@@ -88,7 +88,7 @@ Content-Type: application/json
 ## [ユーザー情報]
 ### Facts
 ```
-GET http://localhost:3000/users/{user_id}
+GET http://localhost:3000/v1/users/{user_id}
 Authorization: Bearer TOKEN_XXXX
 ```
 ### Response
@@ -103,7 +103,7 @@ Authorization: Bearer TOKEN_XXXX
 ## [ユーザー編集]
 ### Facts
 ```
-PUT http://localhost:3000/users/{user_id}
+PUT http://localhost:3000/v1/users/{user_id}
 Content-Type: application/json
 Authorization: Bearer TOKEN_XXXX
 ```
@@ -126,7 +126,7 @@ Authorization: Bearer TOKEN_XXXX
 ## [ユーザー削除]
 ### Facts
 ```
-DELETE http://localhost:3000/users/{user_id}
+DELETE http://localhost:3000/v1/users/{user_id}
 Authorization: Bearer TOKEN_XXXX
 ```
 ### Response
