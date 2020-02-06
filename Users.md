@@ -50,18 +50,25 @@ Content-Type: application/json
 
 ### Validates
 * name
+
     presence: true
+
     length: { maximum: 20 }
 
 * email
+
     presence: true
+
     uniqueness: { case_sensitive: false }
+
     length: { maximum: 255 }
 
 * password
+
     presence: true
 
 * password_confirmation
+
     presence: true
 
 ## [ユーザーログイン]
