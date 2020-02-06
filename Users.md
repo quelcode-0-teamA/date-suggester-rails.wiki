@@ -1,4 +1,5 @@
-### [ユーザー登録]
+# Users関連のAPI Guide
+## [ユーザー登録]
 
 ### Facts
 ```
@@ -46,58 +47,65 @@ password: presence: true
 
 password_confirmation: presence: true
 
-### [ユーザーログイン]
+## [ユーザーログイン]
+### Facts
 ```
 POST http://localhost:3000/login
 Content-Type: application/json
 ```
-
+### Response
 ```json
 {
-  "user": {
-    "email": "email@example.com",
-    "password": "password"
-  }
+  "email": "email@example.com",
+  "password": "password"
 }
 ```
 
-### [ユーザー情報]
+## [ユーザー情報]
+### Facts
 ```
 GET http://localhost:3000/users/{user_id}
 Authorization: Bearer TOKEN_XXXX
 ```
+### Response
+```json
+{
+  "name": "nickname",
+  "age": 18,
+  "gender": 0,
+}
+```
 
-### [ユーザー編集]
+## [ユーザー編集]
+### Facts
 ```
 PUT http://localhost:3000/users/{user_id}
 Content-Type: application/json
 Authorization: Bearer TOKEN_XXXX
 ```
-
+### Arguments
 ```json
 {
-  "user": {
-    "name": "nickname",
-    "age": 18,
-    "gender": 1,
-    "email": 1,
-  }
+  "name": "nickname",
+  "age": 24,
+  "gender": 1,
+  "email": "email@example.com",
 }
 ```
 ### Response
 ```json
 {
-  "message": "ユーザーを削除しました"
+  "message": "ユーザーを編集しました"
 }
 ```
 
-### [ユーザー削除]
+## [ユーザー削除]
+### Facts
 ```
 DELETE http://localhost:3000/users/{user_id}
 Authorization: Bearer TOKEN_XXXX
 ```
-
-Data endpoint response payload
+### Response
 ```json
 {
   "message": "ユーザーを削除しました"
