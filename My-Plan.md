@@ -145,13 +145,10 @@ Authorization: Bearer TOKEN_XXXX
 ```
 
 ## [マイプラン-カレンダー登録]
+GカレンダーのAPI使う
 ### Facts
 ```
-POST http://localhost:3000/v1/mypage/plans/:myplan_id/calendar
-Authorization: Bearer TOKEN_XXXX
 ```
 ### Arguments
 ```json
-{
-}
 ```
