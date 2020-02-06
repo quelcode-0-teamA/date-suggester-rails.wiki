@@ -41,6 +41,7 @@ date_day=2020/02/02
     "area": "東京",
     "schedule": "日程",
     "移動手段": "train",
+    "thumb": "",
     "spots": [
         {
             "name": "てまりのおうち",
@@ -65,6 +66,9 @@ Authorization: Bearer TOKEN_XXXX
     "date_day": "日付"
 }
 ```
+
+## [マイプラン-決定(ノンログイン)]
+ノンログインでの表示考える
 
 ## [マイプラン-変更]
 ### Facts
@@ -145,10 +149,13 @@ Authorization: Bearer TOKEN_XXXX
 ```
 
 ## [マイプラン-カレンダー登録]
-GカレンダーのAPI使う
 ### Facts
 ```
+POST http://localhost:3000/v1/mypage/plans/:myplan_id/calendar
+Authorization: Bearer TOKEN_XXXX
 ```
 ### Arguments
 ```json
+{
+}
 ```
