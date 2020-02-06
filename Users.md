@@ -19,24 +19,24 @@ Content-Type: application/json
 ### Arguments
 ```json
 {
-  "name": "nickname",
-  "age": 18,
-  "gender": 0,
-  "email": "email@example.com",
-  "password": "password",
-  "password_confirmation": "password"
+    "name": "nickname",
+    "age": 18,
+    "gender": 0,
+    "email": "email@example.com",
+    "password": "password",
+    "password_confirmation": "password"
 }
 ```
 
 ### Response
 ```json
 {
-  "id": 1,
-  "name": "user",
-  "email": "email@example.com",
-  "token": "aB6LzQKjEzSzgS82zzcjrnPG",
-  "created_at": "2020-02-06T04:01:54.000Z",
-  "updated_at": "2020-02-06T04:01:54.000Z"
+    "id": 1,
+    "name": "user",
+    "email": "email@example.com",
+    "token": "aB6LzQKjEzSzgS82zzcjrnPG",
+    "created_at": "2020-02-06T04:01:54.000Z",
+    "updated_at": "2020-02-06T04:01:54.000Z"
 }
 ```
 ### Options
@@ -66,8 +66,8 @@ Content-Type: application/json
 ### Response
 ```json
 {
-  "email": "email@example.com",
-  "password": "password"
+    "email": "email@example.com",
+    "password": "password"
 }
 ```
 
@@ -80,9 +80,9 @@ Authorization: Bearer TOKEN_XXXX
 ### Response
 ```json
 {
-  "name": "nickname",
-  "age": 18,
-  "gender": 0,
+    "name": "nickname",
+    "age": 18,
+    "gender": 0,
 }
 ```
 
@@ -96,16 +96,16 @@ Authorization: Bearer TOKEN_XXXX
 ### Arguments
 ```json
 {
-  "name": "nickname",
-  "age": 24,
-  "gender": 1,
-  "email": "email@example.com",
+    "name": "nickname",
+    "age": 24,
+    "gender": 1,
+    "email": "email@example.com",
 }
 ```
 ### Response
 ```json
 {
-  "message": "ユーザーを編集しました"
+    "message": "ユーザーを編集しました"
 }
 ```
 
@@ -118,6 +118,6 @@ Authorization: Bearer TOKEN_XXXX
 ### Response
 ```json
 {
-  "message": "ユーザーを削除しました"
+    "message": "ユーザーを削除しました"
 }
 ```
