@@ -1,23 +1,23 @@
 ### [ユーザー登録]
+
+### Facts
 ```
 POST http://localhost:3000/sign_up
 Content-Type: application/json
 ```
-
+### Arguments
 ```json
 {
-  "sign_up_user_params": {
-    "name": "nickname",
-    "age": 18,
-    "gender": 0,
-    "email": "email@example.com",
-    "password": "password",
-    "password_confirmation": "password"
-  }
+  "name": "nickname",
+  "age": 18,
+  "gender": 0,
+  "email": "email@example.com",
+  "password": "password",
+  "password_confirmation": "password"
 }
 ```
 
-Data endpoint response payload
+### Response
 ```json
 {
   "id": 1,
@@ -28,15 +28,8 @@ Data endpoint response payload
   "updated_at": "2020-02-06T04:01:54.000Z"
 }
 ```
-
-
-* email
-
-**validates**
-
-UNIQUE
-
-* gender
+### Options
+gender
 
 0: unknown
 
@@ -44,21 +37,14 @@ UNIQUE
 
 2: female
 
-### [チュートリアルチェック]
-```
-GET http://localhost:3000/tutorial
-Authorization: Bearer TOKEN_XXXX
-```
-Data endpoint response payload
-```json
-{
-  "tutorial_done": true
-}
-```
-* tutorial_done
-true: done
-false: not done
+### Validates
+name: presence: true, length: { maximum: 20 }
 
+email: presence: true, uniqueness: { case_sensitive: false }, length: { maximum: 255 }
+
+password: presence: true
+
+password_confirmation: presence: true
 
 ### [ユーザーログイン]
 ```
@@ -68,17 +54,11 @@ Content-Type: application/json
 
 ```json
 {
-  "sign_in_user_params": {
+  "user": {
     "email": "email@example.com",
     "password": "password"
   }
 }
-```
-
-### [ユーザー一覧]
-```
-GET http://localhost:3000/users
-Authorization: Bearer TOKEN_XXXX
 ```
 
 ### [ユーザー情報]
@@ -96,10 +76,18 @@ Authorization: Bearer TOKEN_XXXX
 
 ```json
 {
-  "user_params": {
+  "user": {
     "name": "nickname",
-    "profile": "profile"
+    "age": 18,
+    "gender": 1,
+    "email": 1,
   }
+}
+```
+### Response
+```json
+{
+  "message": "ユーザーを削除しました"
 }
 ```
 
@@ -107,4 +95,11 @@ Authorization: Bearer TOKEN_XXXX
 ```
 DELETE http://localhost:3000/users/{user_id}
 Authorization: Bearer TOKEN_XXXX
+```
+
+Data endpoint response payload
+```json
+{
+  "message": "ユーザーを削除しました"
+}
 ```
