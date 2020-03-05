@@ -16,6 +16,8 @@
 
 [DB・Modelsについて](https://github.com/quelcode-0-teamA/date-suggester-rails/wiki/DB%E3%83%BBModels%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
+[メイン処理: デートプラン提案の処理について](https://github.com/quelcode-0-teamA/date-suggester-rails/wiki/%E3%83%87%E3%83%BC%E3%83%88%E3%83%97%E3%83%A9%E3%83%B3%E6%8F%90%E6%A1%88%E3%81%AE%E5%87%A6%E7%90%86%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+
 ## APIドキュメント
 
 [Users API Guide](https://github.com/quelcode-0-teamA/date-suggester-rails/wiki/01.-Users)
