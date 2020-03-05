@@ -6,6 +6,9 @@
 
 デートプランをなかなか決められないあなたに、5秒でデートプランを提案します。
 
+[デモ動画](https://youtu.be/-oIRXczdLGA)
+※実際に触れる環境は用意できてません。
+
 [使用技術について](https://github.com/quelcode-0-teamA/date-suggester-rails/wiki/%E4%BD%BF%E7%94%A8%E6%8A%80%E8%A1%93%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 [DB・Modelsについて](https://github.com/quelcode-0-teamA/date-suggester-rails/wiki/DB%E3%83%BBModels%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
